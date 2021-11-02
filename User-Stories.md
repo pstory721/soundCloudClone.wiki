@@ -30,18 +30,18 @@
 
 ### Songs
 * As a user, I want to be able to upload songs that I have on my device, on to the website.
- * I want to be able to change the name of the song if I decide to go with a different name
-  * I want to have the option to delete the song if I no longer want it to be on the site.
+   * I want to be able to change the name of the song if I decide to go with a different name
+   * I want to have the option to delete the song if I no longer want it to be on the site.
 
 ### Comments
 * As a user, I want to be able to comment on another user's song telling them how I feel about it.
- * I want to be able to update the comment.
-  * I want to be able to delete the comment.
+   * I want to be able to update the comment.
+   * I want to be able to delete the comment.
 
 ### Progress Bar
 * As a user, I want to be able to see the duration of the song.
- * I want to be able to pause and play the song.
-  * I want to be able to skip the song.
+   * I want to be able to pause and play the song.
+   * I want to be able to skip the song.
 
 ### User Pages
 * As a user I want to have a user page where I can upload my songs and manage them there.
