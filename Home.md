@@ -4,3 +4,6 @@ This is list of the features that we plan to have when this site is complete.
 
  # *[Schema](https://github.com/pstory721/soundCloudClone/wiki/Schema)*
 This is our schema page that our database is going to consist of. 
+
+ # *[User Stories](https://github.com/pstory721/soundCloudClone/wiki/User-Stories)*
+This is where the user stories are located
