@@ -2,7 +2,7 @@
 
 
 # Code for Schema
-
+```
 table users {
   id integer
   userName string
@@ -51,3 +51,4 @@ Ref: "likes"."user_id" < "users"."id"
 Ref: "playlist"."user_id" < "users"."id"
 
 Ref: "playlist"."song_id" < "song"."id"
+```
