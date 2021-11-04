@@ -1,12 +1,12 @@
-/login
-Log in page
-This page displays a log in form
+## login
+* Log in page
+* This page displays a log in form
 
-GET /login
-POST /login
+## GET /login
+## POST /login
 /signup
 This page displays a signup form.
 
-Sign up page
+## Sign up page
 GET /signup
 POST /signup
