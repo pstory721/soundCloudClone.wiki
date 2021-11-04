@@ -13,3 +13,22 @@ This page displays a signup form.
 ## Home
 ### Home page 
 * GET /
+
+## Upload
+### Upload Song
+* GET /UploadForm
+* POST /UploadForm
+
+##  Search
+### Search
+* GET /=SearchQuery
+
+## User Page
+### Users Page
+* GET /User-page
+
+## Songs
+### Songs page 
+* GET /Song
+* PATCH /Song
+* DELETE /Song
