@@ -9,3 +9,7 @@ This page displays a log in form
 This page displays a signup form.
 * GET /signup
 * POST /signup
+
+##Home
+###Home page 
+* GET /
