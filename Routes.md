@@ -10,6 +10,6 @@ This page displays a signup form.
 * GET /signup
 * POST /signup
 
-##Home
-###Home page 
+## Home
+### Home page 
 * GET /
