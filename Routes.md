@@ -30,5 +30,5 @@ This page displays a signup form.
 ## Songs
 ### Songs page 
 * GET /Song
-* PATCH /Song
+* PUT /Song
 * DELETE /Song
