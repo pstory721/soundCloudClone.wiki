@@ -7,6 +7,6 @@
 ## signup
 This page displays a signup form.
 
-** Sign up page
+## Sign up page
 * GET /signup
 * POST /signup
